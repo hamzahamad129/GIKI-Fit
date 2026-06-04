@@ -1,0 +1,316 @@
+Source,Restaurant,Item,Price (PKR),Serving Size (est.),Calories (kcal),Protein (g),Carbs (g),Fat (g),Fiber (g),Meal_Type,Day,Protein_per_PKR,Calorie_per_PKR,Protein_pct_cals,Cut_score,Bulk_score
+TUC,Hot Spicy,Margarita Pizza (Small),400.0,2 slices (200g),480,16,62,18,3,,,0.04,1.2,13.33,0.2084,0.0498
+TUC,Hot Spicy,Margarita Pizza (Medium),700.0,4 slices (350g),840,28,110,30,5,,,0.04,1.2,13.33,0.2084,0.0498
+TUC,Hot Spicy,Margarita Pizza (Large),1200.0,6 slices (550g),1320,45,175,48,8,,,0.0375,1.1,13.64,0.2059,0.0415
+TUC,Hot Spicy,Karara Tikka / Fajita / Tandoori / BBQ / Veg Pizza (Med),700.0,4 slices (350g),900,35,105,32,5,,,0.05,1.2857,15.56,0.2503,0.0585
+TUC,Hot Spicy,Crown Crust / JKS / Stuffed Crust / Bihari Kabab / Spaam Cheesy / Supreme / Beef Pepperoni Pizza (Med),800.0,4 slices (380g),980,38,110,36,5,,,0.0475,1.225,15.51,0.2445,0.0533
+TUC,Hot Spicy,Chef Recommended Pizza (Large),1300.0,6 slices (580g),1550,58,175,56,7,,,0.0446,1.1923,14.97,0.2333,0.0502
+TUC,Hot Spicy,Chef Recommended Pizza (XL),1700.0,8 slices (750g),2000,75,225,72,9,,,0.0441,1.1765,15.0,0.2325,0.0489
+TUC,Hot Spicy,Crunchy Pasta,500.0,1 plate (300g),650,22,85,20,4,,,0.044,1.3,13.54,0.2189,0.0584
+TUC,Hot Spicy,Flaming Pasta,400.0,1 plate (280g),580,20,78,18,4,,,0.05,1.45,13.79,0.234,0.0713
+TUC,Hot Spicy,Chicken Biryani Single,150.0,1 portion (250g),420,28,55,12,3,,,0.1867,2.8,26.67,0.6457,0.1986
+TUC,Hot Spicy,Chicken Biryani Double,300.0,2 portions (500g),840,56,110,24,6,,,0.1867,2.8,26.67,0.6457,0.1986
+TUC,Hot Spicy,Sada Biryani Single,100.0,1 portion (250g),350,10,65,8,3,,,0.1,3.5,11.43,0.3196,0.2427
+TUC,Hot Spicy,Sada Biryani Double,200.0,2 portions (500g),700,20,130,16,6,,,0.1,3.5,11.43,0.3196,0.2427
+TUC,Hot Spicy,Zinger Burger,400.0,1 burger (200g),520,28,45,24,2,,,0.07,1.3,21.54,0.3482,0.0638
+TUC,Hot Spicy,Zinger Supreme Burger,600.0,1 burger (250g),680,35,50,32,2,,,0.0583,1.1333,20.59,0.3144,0.0488
+TUC,Hot Spicy,Tower Burger,500.0,1 burger (230g),620,32,48,28,2,,,0.064,1.24,20.65,0.3272,0.058
+TUC,Hot Spicy,Reggy Burger,350.0,1 burger (180g),450,22,42,20,2,,,0.0629,1.2857,19.56,0.3148,0.0612
+TUC,Hot Spicy,Jalapeno Burger,450.0,1 burger (200g),530,28,44,24,2,,,0.0622,1.1778,21.13,0.3277,0.053
+TUC,Hot Spicy,Fillet Burger Single,400.0,1 burger (190g),490,26,43,22,2,,,0.065,1.225,21.22,0.3345,0.0571
+TUC,Hot Spicy,Fillet Burger Double,600.0,1 burger (300g),760,42,60,34,3,,,0.07,1.2667,22.11,0.3534,0.0613
+TUC,Hot Spicy,Zinger + Fillet Burger,600.0,1 burger (300g),790,44,62,36,3,,,0.0733,1.3167,22.28,0.3621,0.0658
+TUC,Hot Spicy,Pizza Parata,350.0,1 roll (200g),540,18,68,20,3,,,0.0514,1.5429,13.33,0.2328,0.0789
+TUC,Hot Spicy,Bihari Roll,450.0,1 roll (220g),580,24,65,22,3,,,0.0533,1.2889,16.55,0.2665,0.0595
+TUC,Hot Spicy,Zinger Wrap,550.0,1 wrap (230g),620,28,68,24,3,,,0.0509,1.1273,18.06,0.2752,0.0466
+TUC,Hot Spicy,Fillet Wrap,550.0,1 wrap (230g),600,26,67,22,3,,,0.0473,1.0909,17.33,0.2608,0.0431
+TUC,Hot Spicy,Mexican Sandwich,400.0,1 sandwich (200g),530,20,60,22,4,,,0.05,1.325,15.09,0.246,0.0616
+TUC,Hot Spicy,Pizza Stacker,500.0,1 sandwich (230g),620,24,68,26,4,,,0.048,1.24,15.48,0.2453,0.0546
+TUC,Hot Spicy,Calzone Chunks,750.0,1 portion (280g),780,28,88,30,4,,,0.0373,1.04,14.36,0.212,0.0369
+TUC,Hot Spicy,Doner Sandwich,500.0,1 sandwich (230g),610,24,65,26,3,,,0.048,1.22,15.74,0.2477,0.0531
+TUC,Hot Spicy,Bake Wings 6pcs,350.0,6 pieces (200g),480,38,8,30,0,,,0.1086,1.3714,31.67,0.5241,0.077
+TUC,Hot Spicy,Fried Wings 6pcs,400.0,6 pieces (220g),560,40,12,36,0,,,0.1,1.4,28.57,0.4772,0.0774
+TUC,Hot Spicy,Nuggets,500.0,8 pieces (200g),520,28,32,28,1,,,0.056,1.04,21.54,0.3182,0.0413
+TUC,Hot Spicy,Kabab Bites,400.0,6 pieces (180g),480,28,20,28,1,,,0.07,1.2,23.33,0.3647,0.0563
+TUC,Hot Spicy,Crispy Chicken 3pcs,600.0,3 pieces (250g),680,42,28,38,1,,,0.07,1.1333,24.71,0.3774,0.0514
+TUC,Hot Spicy,Crispy Chicken Strips,500.0,6 strips (200g),580,36,24,32,1,,,0.072,1.16,24.83,0.3827,0.0538
+TUC,Hot Spicy,Fries (Small),250.0,1 portion (150g),380,5,50,18,4,,,0.02,1.52,5.26,0.0913,0.0711
+TUC,Hot Spicy,Fries (Medium),350.0,1 portion (220g),550,7,72,26,5,,,0.02,1.5714,5.09,0.0897,0.0752
+TUC,Hot Spicy,Fries (Large),500.0,1 portion (300g),750,10,100,36,7,,,0.02,1.5,5.33,0.0919,0.0695
+TUC,Unknown Vendor,Fillet Burger Single,400.0,1 burger (190g),490,26,43,22,2,,,0.065,1.225,21.22,0.3345,0.0571
+TUC,Unknown Vendor,Fillet Burger Double,600.0,1 burger (300g),760,42,60,34,3,,,0.07,1.2667,22.11,0.3534,0.0613
+TUC,Unknown Vendor,Cheese Stick Small,400.0,6 pieces (150g),500,18,42,28,1,,,0.045,1.25,14.4,0.2289,0.0547
+TUC,Unknown Vendor,Cheese Stick Large,500.0,10 pieces (250g),840,30,70,48,1,,,0.06,1.68,14.29,0.2601,0.0912
+TUC,Unknown Vendor,Cheese Spring Roll,400.0,4 pieces (180g),520,14,58,26,2,,,0.035,1.3,10.77,0.1741,0.0565
+TUC,Unknown Vendor,Chicken Mexican Burger,400.0,1 burger (200g),530,28,46,24,2,,,0.07,1.325,21.13,0.3444,0.0657
+TUC,Pizza Place,Smoked Pizza (Medium),800.0,4 slices (350g),870,34,105,30,4,,,0.0425,1.0875,15.63,0.2349,0.0417
+TUC,Pizza Place,Smoked Pizza (Large),1500.0,6 slices (550g),1380,54,165,48,6,,,0.036,0.92,15.65,0.2211,0.0274
+TUC,Pizza Place,Deluxe Pizza (Medium),900.0,4 slices (370g),960,38,110,36,4,,,0.0422,1.0667,15.83,0.2361,0.04
+TUC,Pizza Place,Deluxe Pizza (Large),1600.0,6 slices (580g),1520,60,175,58,6,,,0.0375,0.95,15.79,0.2256,0.0301
+TUC,Pizza Place,Royal Crust Pizza (Medium),1000.0,4 slices (380g),1000,38,118,36,4,,,0.038,1.0,15.2,0.2213,0.034
+TUC,Pizza Place,Royal Crust Pizza (Large),1700.0,6 slices (600g),1600,60,188,58,6,,,0.0353,0.9412,15.0,0.2136,0.0288
+TUC,Pizza Place,Star Bite Pizza (Medium),1000.0,4 slices (400g),1050,40,118,38,5,,,0.04,1.05,15.24,0.2259,0.0383
+TUC,Pizza Place,Star Bite Pizza (Large),1800.0,6 slices (620g),1680,64,190,60,7,,,0.0356,0.9333,15.24,0.2165,0.0283
+TUC,Pizza Place,Pizza Paratha,400.0,1 piece (200g),540,18,68,20,3,,,0.045,1.35,13.33,0.2191,0.0625
+TUC,Pizza Place,Kameera Sandwich,600.0,1 sandwich (250g),650,26,72,26,4,,,0.0433,1.0833,16.0,0.24,0.0416
+TUC,Pizza Place,Lasagna Pasta,500.0,1 plate (320g),680,24,82,24,4,,,0.048,1.36,14.12,0.2328,0.0639
+TUC,Papa Chinos,Hot Wings 5pcs,300.0,5 pieces (150g),360,28,8,22,0,,,0.0933,1.2,31.11,0.4862,0.0614
+TUC,Papa Chinos,Hot Wings 10pcs,600.0,10 pieces (300g),720,56,16,44,0,,,0.0933,1.2,31.11,0.4862,0.0614
+TUC,Papa Chinos,Chicken Piece,300.0,1 piece (150g),280,30,4,14,0,,,0.1,0.9333,42.86,0.6086,0.0449
+TUC,Papa Chinos,Special Sauce,100.0,30ml,80,0,4,7,0,,,0.0,0.8,0.0,0.0,0.0082
+TUC,Papa Chinos,Mayo Dip Sauce,100.0,30ml,100,0,2,10,0,,,0.0,1.0,0.0,0.0,0.0246
+TUC,Papa Chinos,Cocktail Sauce,100.0,30ml,70,0,6,5,0,,,0.0,0.7,0.0,0.0,0.0
+TUC,Papa Chinos,Fries (Regular),250.0,1 portion (150g),380,5,50,18,4,,,0.02,1.52,5.26,0.0913,0.0711
+TUC,Papa Chinos,Fries (Medium),300.0,1 portion (220g),550,7,72,26,5,,,0.0233,1.8333,5.09,0.0968,0.097
+TUC,Papa Chinos,Fries (Large),350.0,1 portion (300g),750,10,100,36,7,,,0.0286,2.1429,5.33,0.1104,0.1229
+TUC,Papa Chinos,Mayo Fries (Regular),260.0,1 portion (160g),450,6,52,24,4,,,0.0231,1.7308,5.33,0.0986,0.0887
+TUC,Papa Chinos,Mayo Fries (Medium),320.0,1 portion (240g),640,8,74,34,5,,,0.025,2.0,5.0,0.0996,0.1108
+TUC,Papa Chinos,Mayo Fries (Large),370.0,1 portion (320g),860,11,100,46,7,,,0.0297,2.3243,5.12,0.1108,0.1378
+TUC,Papa Chinos,Cheese Fries (all sizes),400.0,1 portion (180g),600,14,55,36,4,,,0.035,1.5,9.33,0.1609,0.0723
+TUC,Papa Chinos,Masala Fries (Regular),300.0,1 portion (160g),420,6,54,20,4,,,0.02,1.4,5.71,0.0954,0.0614
+TUC,Papa Chinos,Masala Fries (Medium),350.0,1 portion (230g),600,8,78,28,5,,,0.0229,1.7143,5.33,0.0981,0.0873
+TUC,Papa Chinos,Masala Fries (Large),400.0,1 portion (310g),810,11,106,38,7,,,0.0275,2.025,5.43,0.1089,0.1132
+TUC,Papa Chinos,Pizza Fries,400.0,1 portion (200g),580,14,70,26,4,,,0.035,1.45,9.66,0.1639,0.0684
+TUC,Papa Chinos,Family Deal (2 Large Pizzas + Drink),2700.0,family (1200g),2800,95,360,95,15,,,0.0352,1.037,13.57,0.2003,0.0361
+TUC,Papa Chinos,Supper Offer 4 Zinger Burgers,1200.0,4 burgers (800g),2080,112,180,96,8,,,0.0933,1.7333,21.54,0.3982,0.1013
+TUC,Papa Chinos,Zinger Burger,300.0,1 burger (200g),520,28,45,24,2,,,0.0933,1.7333,21.54,0.3982,0.1013
+TUC,Papa Chinos,Zinger with Fries,350.0,1 set (350g),900,33,95,42,6,,,0.0943,2.5714,14.67,0.3372,0.1673
+TUC,Papa Chinos,Chpli Burger,350.0,1 burger (200g),510,26,44,24,2,,,0.0743,1.4571,20.39,0.3469,0.0766
+TUC,Papa Chinos,Special Burger,500.0,1 burger (250g),660,34,55,32,3,,,0.068,1.32,20.61,0.3354,0.0649
+TUC,Papa Chinos,Pizza Burger,400.0,1 burger (220g),580,28,58,26,3,,,0.07,1.45,19.31,0.3277,0.0752
+TUC,Papa Chinos,Zinger Dubble Tagger,550.0,1 burger (280g),720,40,58,36,3,,,0.0727,1.3091,22.22,0.3603,0.0651
+TUC,Papa Chinos,Zinger Tower with Fries,600.0,1 set (380g),980,42,90,50,6,,,0.07,1.6333,17.14,0.3078,0.0894
+TUC,Papa Chinos,Super Zee B Special with Fries,600.0,1 set (380g),960,40,92,48,6,,,0.0667,1.6,16.67,0.2964,0.0862
+TUC,Papa Chinos,Patty Burger,290.0,1 burger (160g),400,20,38,18,2,,,0.069,1.3793,20.0,0.3319,0.0696
+TUC,Papa Chinos,Patty Burger with Fries,350.0,1 set (310g),780,25,88,36,6,,,0.0714,2.2286,12.82,0.271,0.1366
+TUC,Papa Chinos,Cheese Sandwich,390.0,1 sandwich (180g),480,18,52,22,3,,,0.0462,1.2308,15.0,0.237,0.0535
+TUC,Papa Chinos,Special Sandwich,500.0,1 sandwich (220g),580,24,62,24,4,,,0.048,1.16,16.55,0.2551,0.0485
+TUC,Papa Chinos,Twister Sandwich,500.0,1 sandwich (220g),560,24,60,22,3,,,0.048,1.12,17.14,0.2606,0.0454
+TUC,Papa Chinos,Pizza Sandwich,500.0,1 sandwich (230g),620,22,68,26,4,,,0.044,1.24,14.19,0.2249,0.0537
+TUC,Papa Chinos,Malai Boti Sandwich,490.0,1 sandwich (220g),590,26,58,26,3,,,0.0531,1.2041,17.63,0.276,0.053
+TUC,Papa Chinos,Chapli Sandwich,490.0,1 sandwich (220g),580,26,56,26,3,,,0.0531,1.1837,17.93,0.2788,0.0514
+TUC,Papa Chinos,Pizza Shawarma,350.0,1 wrap (230g),560,22,65,22,4,,,0.0629,1.6,15.71,0.2794,0.0855
+TUC,Papa Chinos,Alapino Sandwich,500.0,1 sandwich (220g),590,24,60,26,3,,,0.048,1.18,16.27,0.2526,0.05
+TUC,Papa Chinos,Crunchi Sandwich,490.0,1 sandwich (220g),580,24,58,26,3,,,0.049,1.1837,16.55,0.2573,0.0505
+TUC,Papa Chinos,Papa Chinos Special Pasta,450.0,1 plate (300g),680,24,85,22,4,,,0.0533,1.5111,14.12,0.2442,0.0767
+TUC,Papa Chinos,Creamy Pasta,500.0,1 plate (320g),720,22,88,26,4,,,0.044,1.44,12.22,0.2067,0.0693
+TUC,Papa Chinos,Crunchy Pasta,500.0,1 plate (310g),700,24,86,24,4,,,0.048,1.4,13.71,0.229,0.067
+TUC,Papa Chinos,Mini Pasta,400.0,1 plate (250g),550,18,70,18,3,,,0.045,1.375,13.09,0.2169,0.0645
+TUC,Papa Chinos,Chicken Tikka Pizza (Small),390.0,2 slices (200g),510,22,58,20,3,,,0.0564,1.3077,17.25,0.2796,0.0616
+TUC,Papa Chinos,Chicken Tikka Pizza (Medium),900.0,4 slices (380g),960,42,110,36,5,,,0.0467,1.0667,17.5,0.2611,0.0411
+TUC,Papa Chinos,Chicken Tikka Pizza (Large),1200.0,6 slices (560g),1440,63,165,54,8,,,0.0525,1.2,17.5,0.2735,0.0525
+TUC,Papa Chinos,Malai Boti Shawarma,400.0,1 wrap (230g),580,28,58,24,3,,,0.07,1.45,19.31,0.3277,0.0752
+TUC,Papa Chinos,Alapino Shawarma,250.0,1 wrap (200g),480,22,52,20,3,,,0.088,1.92,18.33,0.3573,0.1149
+TUC,Papa Chinos,Special Shawarma Platter,300.0,1 platter (280g),620,30,60,28,4,,,0.1,2.0667,19.35,0.3924,0.1283
+TUC,Papa Chinos,Chicken Shawarma,250.0,1 wrap (200g),460,24,50,18,3,,,0.096,1.84,20.87,0.3978,0.11
+TUC,Papa Chinos,Chicken Cheese Shawarma,280.0,1 wrap (210g),520,26,52,22,3,,,0.0929,1.8571,20.0,0.3832,0.1108
+TUC,Papa Chinos,Zinger Shawarma,300.0,1 wrap (220g),560,28,55,24,3,,,0.0933,1.8667,20.0,0.384,0.1116
+TUC,Papa Chinos,Chicken Mushroom Shawarma,300.0,1 wrap (220g),520,26,54,22,3,,,0.0867,1.7333,20.0,0.3699,0.1001
+TUC,Papa Chinos,Kabab Roll Shawarma,350.0,1 wrap (230g),580,28,58,24,3,,,0.08,1.6571,19.31,0.3492,0.093
+TUC,Papa Chinos,Chicken Paratha Roll,250.0,1 roll (200g),480,20,58,18,3,,,0.08,1.92,16.67,0.3249,0.1135
+TUC,Papa Chinos,Twister Roll,280.0,1 roll (200g),480,20,56,20,3,,,0.0714,1.7143,16.67,0.3064,0.0959
+TUC,Papa Chinos,Arabian Paratha Roll,250.0,1 roll (200g),460,18,58,16,3,,,0.072,1.84,15.65,0.2983,0.1059
+TUC,Papa Chinos,Jumbo Paratha Roll Special,300.0,1 roll (250g),620,28,68,24,4,,,0.0933,2.0667,18.06,0.3662,0.1272
+TUC,Papa Chinos,Zinger Paratha Roll,280.0,1 roll (210g),560,26,62,22,3,,,0.0929,2.0,18.57,0.37,0.1219
+TUC,Papa Chinos,Duble Paratha Roll,250.0,1 roll (200g),520,22,62,20,3,,,0.088,2.08,16.92,0.3443,0.1274
+TUC,Papa Chinos,Fajita Paratha Roll,320.0,1 roll (220g),580,26,65,22,4,,,0.0812,1.8125,17.93,0.339,0.1053
+TUC,Papa Chinos,KMC Paratha Roll Special,250.0,1 roll (200g),500,22,60,18,3,,,0.088,2.0,17.6,0.3506,0.1211
+TUC,Papa Chinos,Kabab Roll,250.0,1 roll (200g),500,24,55,20,3,,,0.096,2.0,19.2,0.3825,0.1224
+TUC,Papa Chinos,Malai Boti Paratha,400.0,1 roll (250g),620,30,65,24,4,,,0.075,1.55,19.35,0.3388,0.0838
+TUC,Desi Restaurant,Matka Handi (Medium),1100.0,2 servings (400g),720,48,18,46,2,,,0.0436,0.6545,26.67,0.3387,0.0108
+TUC,Desi Restaurant,Matka Handi (Large),2200.0,4 servings (800g),1440,96,36,92,4,,,0.0436,0.6545,26.67,0.3387,0.0108
+TUC,Desi Restaurant,Chicken Makhni Handi (Medium),1100.0,2 servings (400g),780,50,20,50,2,,,0.0455,0.7091,25.64,0.3333,0.015
+TUC,Desi Restaurant,Chicken Makhni Handi (Large),2200.0,4 servings (800g),1560,100,40,100,4,,,0.0455,0.7091,25.64,0.3333,0.015
+TUC,Desi Restaurant,Chicken Achari Handi (Medium),1100.0,2 servings (400g),750,48,18,48,2,,,0.0436,0.6818,25.6,0.3289,0.0126
+TUC,Desi Restaurant,Chicken Achari Handi (Large),2200.0,4 servings (800g),1500,96,36,96,4,,,0.0436,0.6818,25.6,0.3289,0.0126
+TUC,Desi Restaurant,Black Pepper Handi (Medium),1100.0,2 servings (400g),740,48,16,48,2,,,0.0436,0.6727,25.95,0.3321,0.012
+TUC,Desi Restaurant,Black Pepper Handi (Large),2200.0,4 servings (800g),1480,96,32,96,4,,,0.0436,0.6727,25.95,0.3321,0.012
+TUC,Desi Restaurant,Fry Qema,400.0,1 plate (250g),550,32,12,38,1,,,0.08,1.375,23.27,0.3856,0.0715
+TUC,Desi Restaurant,BBQ Qema,400.0,1 plate (250g),560,30,14,38,1,,,0.075,1.4,21.43,0.3579,0.0724
+TUC,Desi Restaurant,Chicken Karahi (Medium),1100.0,2 servings (400g),760,50,16,50,2,,,0.0455,0.6909,26.32,0.3396,0.0138
+TUC,Desi Restaurant,Chicken Karahi (Large),2200.0,4 servings (800g),1520,100,32,100,4,,,0.0455,0.6909,26.32,0.3396,0.0138
+TUC,Desi Restaurant,Chicken Makhni Karahi (Medium),1100.0,2 servings (400g),800,50,20,52,2,,,0.0455,0.7273,25.0,0.3275,0.0162
+TUC,Desi Restaurant,Chicken Makhni Karahi (Large),2200.0,4 servings (800g),1600,100,40,104,4,,,0.0455,0.7273,25.0,0.3275,0.0162
+TUC,Desi Restaurant,BBQ Platter (Medium),1500.0,2 servings (500g),1050,65,25,70,2,,,0.0433,0.7,24.76,0.3205,0.0137
+TUC,Desi Restaurant,BBQ Platter (Large),2200.0,4 servings (900g),1900,117,45,126,4,,,0.0532,0.8636,24.63,0.3406,0.0279
+TUC,Desi Restaurant,Tikka Biryani (Medium),500.0,2 servings (450g),700,40,90,18,4,,,0.08,1.4,22.86,0.3818,0.0734
+TUC,Desi Restaurant,Tikka Fried Rice (Medium),500.0,2 servings (450g),680,32,95,18,3,,,0.064,1.36,18.82,0.3103,0.0671
+TUC,Desi Restaurant,Tikka Pulao (Medium),500.0,2 servings (450g),650,35,88,16,3,,,0.07,1.3,21.54,0.3482,0.0638
+TUC,Waseem Bucks,Lassi (Small),100.0,250ml,180,8,24,6,0,,,0.08,1.8,17.78,0.3351,0.1041
+TUC,Waseem Bucks,Lassi (Large),150.0,400ml,290,13,38,10,0,,,0.0867,1.9333,17.93,0.3508,0.1157
+TUC,Waseem Bucks,Mint Lassi (Small),100.0,250ml,175,8,23,6,0,,,0.08,1.75,18.29,0.3398,0.1002
+TUC,Waseem Bucks,Mint Lassi (Large),150.0,400ml,280,13,37,10,0,,,0.0867,1.8667,18.57,0.3567,0.1105
+TUC,Waseem Bucks,Blue Berry Lassi (Small),150.0,250ml,220,7,30,7,0,,,0.0467,1.4667,12.73,0.2172,0.072
+TUC,Waseem Bucks,Blue Berry Lassi (Large),220.0,400ml,340,11,46,11,0,,,0.05,1.5455,12.94,0.2262,0.0788
+TUC,Waseem Bucks,Strawberry Lassi (Small),220.0,300ml,280,8,38,8,0,,,0.0364,1.2727,11.43,0.1832,0.0547
+TUC,Waseem Bucks,Strawberry Lassi (Large),300.0,450ml,420,12,57,12,0,,,0.04,1.4,11.43,0.1909,0.0654
+TUC,Waseem Bucks,Mango Lassi (Small),220.0,300ml,290,8,40,8,0,,,0.0364,1.3182,11.03,0.1795,0.0582
+TUC,Waseem Bucks,Mango Lassi (Large),300.0,450ml,430,12,60,12,0,,,0.04,1.4333,11.16,0.1884,0.068
+TUC,Waseem Bucks,Mango Tang (Small),100.0,250ml,100,0,25,0,0,,,0.0,1.0,0.0,0.0,0.0246
+TUC,Waseem Bucks,Mango Tang (Large),150.0,400ml,160,0,40,0,0,,,0.0,1.0667,0.0,0.0,0.0301
+TUC,Waseem Bucks,Orange Tang (Small),100.0,250ml,95,0,24,0,0,,,0.0,0.95,0.0,0.0,0.0205
+TUC,Waseem Bucks,Orange Tang (Large),150.0,400ml,150,0,38,0,0,,,0.0,1.0,0.0,0.0,0.0246
+TUC,Waseem Bucks,Pineapple Tang (Small),100.0,250ml,95,0,24,0,0,,,0.0,0.95,0.0,0.0,0.0205
+TUC,Waseem Bucks,Pineapple Tang (Large),150.0,400ml,150,0,38,0,0,,,0.0,1.0,0.0,0.0,0.0246
+TUC,Waseem Bucks,Lemon Tang (Small),100.0,250ml,90,0,22,0,0,,,0.0,0.9,0.0,0.0,0.0164
+TUC,Waseem Bucks,Lemon Tang (Large),150.0,400ml,145,0,36,0,0,,,0.0,0.9667,0.0,0.0,0.0219
+TUC,Waseem Bucks,Mix Tang (Small),100.0,250ml,95,0,24,0,0,,,0.0,0.95,0.0,0.0,0.0205
+TUC,Waseem Bucks,Mix Tang (Large),150.0,400ml,150,0,38,0,0,,,0.0,1.0,0.0,0.0,0.0246
+TUC,Waseem Bucks,Lemon Soda (Small),100.0,250ml,80,0,20,0,0,,,0.0,0.8,0.0,0.0,0.0082
+TUC,Waseem Bucks,Lemon Soda (Large),150.0,400ml,128,0,32,0,0,,,0.0,0.8533,0.0,0.0,0.0126
+TUC,Waseem Bucks,Mint Margarita,100.0,250ml,85,0,21,0,0,,,0.0,0.85,0.0,0.0,0.0123
+TUC,Waseem Bucks,Banana Shake (Small),200.0,300ml,320,8,45,10,1,,,0.04,1.6,10.0,0.1778,0.0812
+TUC,Waseem Bucks,Banana Shake (Medium),300.0,450ml,480,12,68,15,2,,,0.04,1.6,10.0,0.1778,0.0812
+TUC,Waseem Bucks,Oreo Shake (Small),200.0,300ml,360,8,48,14,1,,,0.04,1.8,8.89,0.1675,0.0972
+TUC,Waseem Bucks,Oreo Shake (Medium),300.0,450ml,540,12,72,21,1,,,0.04,1.8,8.89,0.1675,0.0972
+TUC,Waseem Bucks,Milo Shake (Small),200.0,300ml,340,9,46,12,1,,,0.045,1.7,10.59,0.1939,0.0901
+TUC,Waseem Bucks,Milo Shake (Medium),300.0,450ml,510,14,69,18,2,,,0.0467,1.7,10.98,0.2011,0.0904
+TUC,Waseem Bucks,Cold Coffee (Small),200.0,300ml,280,7,35,12,0,,,0.035,1.4,10.0,0.167,0.0644
+TUC,Waseem Bucks,Cold Coffee (Medium),300.0,450ml,420,11,53,18,0,,,0.0367,1.4,10.48,0.1751,0.0648
+TUC,Waseem Bucks,Power Shake (Small),200.0,300ml,350,12,42,12,1,,,0.06,1.75,13.71,0.2548,0.0967
+TUC,Waseem Bucks,Power Shake (Medium),300.0,450ml,525,18,63,18,2,,,0.06,1.75,13.71,0.2548,0.0967
+TUC,Waseem Bucks,Apple Shake (Small),200.0,300ml,270,5,42,8,1,,,0.025,1.35,7.41,0.1218,0.0584
+TUC,Waseem Bucks,Apple Shake (Medium),300.0,450ml,405,8,63,12,2,,,0.0267,1.35,7.9,0.1299,0.0588
+TUC,Waseem Bucks,Apple Juice (Small),200.0,300ml,180,1,44,0,1,,,0.005,0.9,2.22,0.0311,0.0177
+TUC,Waseem Bucks,Apple Juice (Medium),300.0,450ml,270,2,66,0,2,,,0.0067,0.9,2.96,0.0416,0.0182
+TUC,Waseem Bucks,Pineapple Shake (Small),200.0,300ml,260,5,42,8,1,,,0.025,1.3,7.69,0.1243,0.0544
+TUC,Waseem Bucks,Pineapple Shake (Medium),300.0,450ml,390,8,63,12,2,,,0.0267,1.3,8.21,0.1328,0.0548
+TUC,Waseem Bucks,Ice Cream Shake (Small),200.0,300ml,380,8,50,16,0,,,0.04,1.9,8.42,0.1632,0.1052
+TUC,Waseem Bucks,Mango Shake (Small),200.0,300ml,290,6,46,8,1,,,0.03,1.45,8.28,0.1405,0.0674
+TUC,Waseem Bucks,Strawberry Shake (Small),200.0,300ml,270,6,40,8,1,,,0.03,1.35,8.89,0.1461,0.0594
+TUC,Waseem Bucks,Strawberry Shake (Medium),300.0,450ml,405,9,60,12,2,,,0.03,1.35,8.89,0.1461,0.0594
+TUC,Waseem Bucks,Strawberry Juice (Small),200.0,300ml,180,2,42,1,1,,,0.01,0.9,4.44,0.0623,0.0191
+TUC,Waseem Bucks,Strawberry Juice (Medium),300.0,450ml,270,3,63,2,2,,,0.01,0.9,4.44,0.0623,0.0191
+TUC,Waseem Bucks,Peach Shake (Small),200.0,300ml,270,6,40,8,1,,,0.03,1.35,8.89,0.1461,0.0594
+TUC,Waseem Bucks,Peach Shake (Medium),300.0,450ml,405,9,60,12,2,,,0.03,1.35,8.89,0.1461,0.0594
+TUC,Waseem Bucks,Peach Juice (Small),200.0,300ml,165,1,40,0,1,,,0.005,0.825,2.42,0.033,0.0117
+TUC,Waseem Bucks,Peach Juice (Medium),300.0,450ml,248,2,60,0,2,,,0.0067,0.8267,3.23,0.0441,0.0123
+TUC,Waseem Bucks,Oreo + Milo (Small),200.0,300ml,370,9,50,14,1,,,0.045,1.85,9.73,0.186,0.1021
+TUC,Waseem Bucks,Oreo + Milo (Medium),300.0,450ml,555,14,75,21,2,,,0.0467,1.85,10.09,0.193,0.1023
+TUC,Waseem Bucks,Oreo + Coffee (Small),200.0,300ml,360,8,48,14,0,,,0.04,1.8,8.89,0.1675,0.0972
+TUC,Waseem Bucks,Oreo + Coffee (Medium),300.0,450ml,540,12,72,21,0,,,0.04,1.8,8.89,0.1675,0.0972
+TUC,Waseem Bucks,Oreo Banana (Small),200.0,300ml,380,8,52,14,1,,,0.04,1.9,8.42,0.1632,0.1052
+TUC,Waseem Bucks,Oreo Banana (Medium),300.0,450ml,570,12,78,21,2,,,0.04,1.9,8.42,0.1632,0.1052
+TUC,New Ayan Garden,Ayan Special Sandwich,450.0,1 sandwich (220g),580,24,64,24,4,,,0.0533,1.2889,16.55,0.2665,0.0595
+TUC,New Ayan Garden,Zinger Sandwich,350.0,1 sandwich (190g),500,24,50,22,3,,,0.0686,1.4286,19.2,0.3237,0.0733
+TUC,New Ayan Garden,Chicken Sandwich,350.0,1 sandwich (190g),480,22,50,20,3,,,0.0629,1.3714,18.33,0.3035,0.0678
+TUC,New Ayan Garden,Club Sandwich,350.0,1 sandwich (200g),520,22,52,22,3,,,0.0629,1.4857,16.92,0.2905,0.0766
+TUC,New Ayan Garden,Breast Sandwich,350.0,1 sandwich (190g),460,28,46,18,3,,,0.08,1.3143,24.35,0.3955,0.067
+TUC,New Ayan Garden,Pizza Sandwich,450.0,1 sandwich (220g),580,22,68,22,4,,,0.0489,1.2889,15.17,0.2444,0.0586
+TUC,New Ayan Garden,Cheese Sandwich,400.0,1 sandwich (200g),540,20,56,24,3,,,0.05,1.35,14.81,0.2434,0.0635
+TUC,New Ayan Garden,Afghani Sandwich,300.0,1 sandwich (180g),480,24,48,20,3,,,0.08,1.6,20.0,0.3555,0.0886
+TUC,New Ayan Garden,Chicken Roll,250.0,1 roll (180g),430,18,52,16,3,,,0.072,1.72,16.74,0.3084,0.0965
+TUC,New Ayan Garden,Zinger Roll,350.0,1 roll (200g),520,24,55,20,3,,,0.0686,1.4857,18.46,0.3169,0.0777
+TUC,New Ayan Garden,Cheese Roll,300.0,1 roll (190g),480,18,54,20,2,,,0.06,1.6,15.0,0.2666,0.0849
+TUC,New Ayan Garden,Mushroom Roll,300.0,1 roll (190g),450,16,55,18,3,,,0.0533,1.5,14.22,0.2451,0.0759
+TUC,New Ayan Garden,Olives Roll,300.0,1 roll (190g),440,15,55,18,3,,,0.05,1.4667,13.64,0.2327,0.0726
+TUC,New Ayan Garden,Ayan Special Roll,450.0,1 roll (220g),600,26,65,24,4,,,0.0578,1.3333,17.33,0.2833,0.0638
+TUC,New Ayan Garden,Pizza Roll,450.0,1 roll (220g),590,22,68,22,4,,,0.0489,1.3111,14.92,0.2421,0.0603
+TUC,New Ayan Garden,Bihari Roll,400.0,1 roll (210g),560,24,62,22,3,,,0.06,1.4,17.14,0.2863,0.0694
+TUC,New Ayan Garden,Chk Shwarma Platter,450.0,1 platter (280g),650,34,62,28,4,,,0.0756,1.4444,20.92,0.3545,0.0759
+TUC,New Ayan Garden,Cheese Platter,550.0,1 platter (300g),740,34,68,34,4,,,0.0618,1.3455,18.38,0.3016,0.0656
+TUC,New Ayan Garden,Mushroom Platter,500.0,1 platter (290g),680,30,68,30,4,,,0.06,1.36,17.65,0.291,0.0663
+TUC,New Ayan Garden,Olives Platter,500.0,1 platter (290g),660,28,68,28,4,,,0.056,1.32,16.97,0.2762,0.0624
+TUC,New Ayan Garden,Ayan Special Platter,600.0,1 platter (320g),800,38,72,36,5,,,0.0633,1.3333,19.0,0.3105,0.065
+TUC,New Ayan Garden,Chicken Shwarma,250.0,1 wrap (200g),460,24,50,18,3,,,0.096,1.84,20.87,0.3978,0.11
+TUC,New Ayan Garden,Zinger Shwarma,350.0,1 wrap (210g),540,28,52,22,3,,,0.08,1.5429,20.74,0.3623,0.0842
+TUC,New Ayan Garden,Cheese Shwarma,300.0,1 wrap (200g),500,24,52,20,3,,,0.08,1.6667,19.2,0.3481,0.0938
+TUC,New Ayan Garden,Pizza Shwarma,400.0,1 wrap (220g),560,22,65,22,4,,,0.055,1.4,15.71,0.2624,0.0684
+TUC,New Ayan Garden,Ayan Special Shwarma,400.0,1 wrap (230g),600,28,60,26,4,,,0.07,1.5,18.67,0.3218,0.079
+TUC,New Ayan Garden,Small Fries,200.0,1 portion (150g),380,5,50,18,4,,,0.025,1.9,5.26,0.102,0.1027
+TUC,New Ayan Garden,Medium Fries,350.0,1 portion (220g),550,7,72,26,5,,,0.02,1.5714,5.09,0.0897,0.0752
+TUC,New Ayan Garden,Large Fries,450.0,1 portion (300g),750,10,100,36,7,,,0.0222,1.6667,5.33,0.0966,0.0833
+TUC,New Ayan Garden,Family Fries,550.0,1 portion (400g),1000,13,133,48,9,,,0.0236,1.8182,5.2,0.0984,0.0958
+TUC,New Ayan Garden,Pizza Fries,400.0,1 portion (200g),580,14,70,26,4,,,0.035,1.45,9.66,0.1639,0.0684
+TUC,New Ayan Garden,Matka Fries,600.0,1 portion (250g),720,18,82,34,5,,,0.03,1.2,10.0,0.1563,0.0476
+TUC,New Ayan Garden,Loaded Fries,700.0,1 portion (280g),850,20,95,40,5,,,0.0286,1.2143,9.41,0.1479,0.0484
+TUC,New Ayan Garden,Zinger + Fries,400.0,1 set (350g),900,33,95,42,6,,,0.0825,2.25,14.67,0.3119,0.14
+TUC,New Ayan Garden,Zinger Burger,350.0,1 burger (200g),520,28,45,24,2,,,0.08,1.4857,21.54,0.3697,0.0799
+TUC,New Ayan Garden,Patty + Fries,400.0,1 set (310g),760,25,85,34,6,,,0.0625,1.9,13.16,0.2551,0.109
+TUC,New Ayan Garden,Double Decker,550.0,1 burger (270g),720,40,58,36,3,,,0.0727,1.3091,22.22,0.3603,0.0651
+TUC,New Ayan Garden,Ayan Special Burger,600.0,1 burger (280g),780,42,60,40,3,,,0.07,1.3,21.54,0.3482,0.0638
+TUC,New Ayan Garden,Fillet + Fries,450.0,1 set (340g),830,32,90,38,6,,,0.0711,1.8444,15.42,0.2943,0.1061
+TUC,New Ayan Garden,Crispy Burger,350.0,1 burger (200g),510,26,45,24,2,,,0.0743,1.4571,20.39,0.3469,0.0766
+TUC,New Ayan Garden,Pizza Burger,350.0,1 burger (200g),560,26,60,24,3,,,0.0743,1.6,18.57,0.3301,0.0876
+TUC,New Ayan Garden,BBQ Burger,350.0,1 burger (200g),530,28,46,24,2,,,0.08,1.5143,21.13,0.3659,0.0821
+TUC,New Ayan Garden,Super Zee Burger,600.0,1 burger (280g),760,40,60,38,3,,,0.0667,1.2667,21.05,0.3366,0.0606
+TUC,New Ayan Garden,Creamiami Burger,550.0,1 burger (260g),700,38,56,36,3,,,0.0691,1.2727,21.71,0.3478,0.0616
+TUC,New Ayan Garden,Grill Burger,400.0,1 burger (220g),560,32,46,26,2,,,0.08,1.4,22.86,0.3818,0.0734
+TUC,New Ayan Garden,Chicken Wrap,400.0,1 wrap (220g),540,26,58,22,3,,,0.065,1.35,19.26,0.3165,0.0666
+TUC,New Ayan Garden,Special Wrap,450.0,1 wrap (230g),600,28,62,26,4,,,0.0622,1.3333,18.67,0.3051,0.0647
+TUC,New Ayan Garden,Turkish Wrap,400.0,1 wrap (220g),560,28,58,24,3,,,0.07,1.4,20.0,0.334,0.0714
+TUC,New Ayan Garden,Zinger Wrap,400.0,1 wrap (210g),540,26,56,22,3,,,0.065,1.35,19.26,0.3165,0.0666
+TUC,New Ayan Garden,Crunchy Pasta,500.0,1 plate (300g),680,24,84,24,4,,,0.048,1.36,14.12,0.2328,0.0639
+TUC,New Ayan Garden,Creamy Pasta,450.0,1 plate (300g),700,22,86,26,4,,,0.0489,1.5556,12.57,0.2205,0.0794
+TUC,New Ayan Garden,Butter Cream Pasta,500.0,1 plate (310g),720,22,88,28,4,,,0.044,1.44,12.22,0.2067,0.0693
+TUC,New Ayan Garden,Matka Pasta,600.0,1 plate (330g),780,24,92,32,4,,,0.04,1.3,12.31,0.199,0.0576
+TUC,New Ayan Garden,Chicken Tikka Pizza (Small),400.0,2 slices (200g),510,22,58,20,3,,,0.055,1.275,17.25,0.2766,0.0588
+TUC,New Ayan Garden,Chicken Tikka Pizza (Medium),700.0,4 slices (380g),960,42,110,36,5,,,0.06,1.3714,17.5,0.2896,0.0672
+TUC,New Ayan Garden,Chicken Tikka Pizza (Large),1200.0,6 slices (560g),1440,63,165,54,8,,,0.0525,1.2,17.5,0.2735,0.0525
+TUC,New Ayan Garden,Chicken Tikka Pizza (XL),1500.0,8 slices (720g),1850,81,212,70,10,,,0.054,1.2333,17.51,0.2768,0.0554
+TUC,New Ayan Garden,Ayan Special Pizza (Small),500.0,2 slices (220g),580,24,64,24,4,,,0.048,1.16,16.55,0.2551,0.0485
+TUC,New Ayan Garden,Ayan Special Pizza (Medium),800.0,4 slices (420g),1100,46,122,46,7,,,0.0575,1.375,16.73,0.2772,0.067
+TUC,New Ayan Garden,Ayan Special Pizza (Large),1400.0,6 slices (620g),1620,68,180,68,10,,,0.0486,1.1571,16.79,0.2586,0.0484
+TUC,New Ayan Garden,Ayan Special Pizza (XL),1800.0,8 slices (800g),2090,88,232,88,13,,,0.0489,1.1611,16.84,0.2597,0.0488
+TUC,New Ayan Garden,Wings 5pcs,250.0,5 pieces (150g),360,28,8,22,0,,,0.112,1.44,31.11,0.5263,0.0827
+TUC,New Ayan Garden,Hot Shots 5pcs,400.0,5 pieces (150g),420,28,18,24,1,,,0.07,1.05,26.67,0.3954,0.0454
+TUC,New Ayan Garden,Nuggets 5pcs,300.0,5 pieces (125g),330,18,20,18,1,,,0.06,1.1,21.82,0.3293,0.0467
+TUC,New Ayan Garden,Chicken Strips 4pcs,400.0,4 strips (150g),400,28,20,20,1,,,0.07,1.0,28.0,0.4076,0.0418
+TUC,BBQ Place,Chicken Tikka,350.0,1 serving (200g),380,42,4,20,0,,,0.12,1.0857,44.21,0.6639,0.0596
+TUC,BBQ Place,Malai Tikka,400.0,1 serving (200g),420,40,4,26,0,,,0.1,1.05,38.1,0.5648,0.0526
+TUC,BBQ Place,Chicken Boti,450.0,1 serving (200g),400,40,6,22,0,,,0.0889,0.8889,40.0,0.5585,0.0392
+TUC,BBQ Place,Malai Boti,500.0,1 serving (220g),460,42,6,28,0,,,0.084,0.92,36.52,0.516,0.0399
+TUC,BBQ Place,Kastoori Boti,550.0,1 serving (220g),480,42,6,30,0,,,0.0764,0.8727,35.0,0.4857,0.0348
+TUC,BBQ Place,Seekh Kebab,70.0,1 piece (60g),140,12,6,8,1,,,0.1714,2.0,34.29,0.683,0.1348
+TUC,BBQ Place,Chicken Karahi (Medium),1100.0,2 servings (400g),760,50,16,50,2,,,0.0455,0.6909,26.32,0.3396,0.0138
+TUC,Karahi Menu,Chicken Karahi (Small),1000.0,2 servings (400g),760,50,16,50,2,,,0.05,0.76,26.32,0.3492,0.0198
+TUC,Karahi Menu,Chicken Karahi (Medium),2000.0,4 servings (800g),1520,100,32,100,4,,,0.05,0.76,26.32,0.3492,0.0198
+TUC,Karahi Menu,Chicken Karahi with White (Medium),1000.0,2 servings (400g),740,50,14,48,1,,,0.05,0.74,27.03,0.3558,0.0185
+TUC,Karahi Menu,Chicken Karahi with White (Large),2000.0,4 servings (800g),1480,100,28,96,2,,,0.05,0.74,27.03,0.3558,0.0185
+TUC,Karahi Menu,Boneless Karahi (Medium),1300.0,2 servings (420g),800,54,14,52,1,,,0.0415,0.6154,27.0,0.3373,0.0075
+TUC,Karahi Menu,Boneless Karahi (Large),2400.0,4 servings (840g),1600,108,28,104,2,,,0.045,0.6667,27.0,0.3448,0.012
+TUC,Karahi Menu,Shinwari Karahi (Small),1100.0,2 servings (400g),780,50,12,52,1,,,0.0455,0.7091,25.64,0.3333,0.015
+TUC,Karahi Menu,Shinwari Karahi (Large),2000.0,4 servings (800g),1560,100,24,104,2,,,0.05,0.78,25.64,0.343,0.0212
+TUC,Karahi Menu,Peshwari / Karachi Karahi (Small),1000.0,2 servings (400g),760,50,14,50,1,,,0.05,0.76,26.32,0.3492,0.0198
+TUC,Karahi Menu,Peshwari / Karachi Karahi (Large),2000.0,4 servings (800g),1520,100,28,100,2,,,0.05,0.76,26.32,0.3492,0.0198
+TUC,Karahi Menu,Boneless Karahi (Lahori) (Medium),1200.0,2 servings (400g),820,54,14,54,1,,,0.045,0.6833,26.34,0.3387,0.0131
+TUC,Karahi Menu,Boneless Karahi (Lahori) (Large),2200.0,4 servings (800g),1640,108,28,108,2,,,0.0491,0.7455,26.34,0.3475,0.0186
+TUC,Karahi Menu,Chicken Afghani / Chicken White Afghani (Medium),1300.0,2 servings (420g),840,54,16,54,1,,,0.0415,0.6462,25.71,0.3254,0.0095
+TUC,Karahi Menu,Chicken Afghani / Chicken White Afghani (Large),2400.0,4 servings (840g),1680,108,32,108,2,,,0.045,0.7,25.71,0.3329,0.0142
+TUC,Karahi Menu,Boneless Karahi (Karachi) (Medium),1200.0,2 servings (400g),810,54,14,52,1,,,0.045,0.675,26.67,0.3417,0.0126
+TUC,Karahi Menu,Boneless Karahi (Karachi) (Large),2200.0,4 servings (800g),1620,108,28,104,2,,,0.0491,0.7364,26.67,0.3505,0.018
+TUC,Karahi Menu,Kebab Karahi (Medium),1200.0,2 servings (400g),820,50,18,50,2,,,0.0417,0.6833,24.39,0.3137,0.0121
+TUC,Karahi Menu,Kebab Karahi (Large),2200.0,4 servings (800g),1640,100,36,100,4,,,0.0455,0.7455,24.39,0.3219,0.0175
+TUC,Karahi Menu,Boneless Platter (Medium),1500.0,2 servings (450g),900,60,18,56,2,,,0.04,0.6,26.67,0.331,0.006
+Cafe,GIKafe,Chicken Biryani,240.0,1 plate (350g),520,32,68,14,4,,,0.1333,2.1667,24.62,0.5123,0.1414
+Cafe,GIKafe,Chicken Karahi,240.0,1 serving (300g),480,40,12,30,2,,,0.1667,2.0,33.33,0.6641,0.134
+Cafe,GIKafe,Chicken Tikka,240.0,2 pieces (200g),380,42,4,20,0,,,0.175,1.5833,44.21,0.7819,0.105
+Cafe,GIKafe,Dall Mash,80.0,1 bowl (250g),280,14,38,8,8,,,0.175,3.5,20.0,0.5593,0.2523
+Cafe,GIKafe,Seekh Kabab,80.0,2 pieces (120g),280,24,10,16,1,,,0.3,3.5,34.29,0.9588,0.2684
+Cafe,GIKafe,Roti,12.0,1 piece (60g),150,4,30,2,2,,,0.3333,12.5,10.67,0.8131,1.0
+Cafe,GIKafe,Fresh Raita,60.0,1 bowl (150g),110,5,10,5,0,,,0.0833,1.8333,18.18,0.3458,0.1073
+Cafe,GIKafe,Aloo Karela,100.0,1 serving (200g),220,5,28,10,5,,,0.05,2.2,9.09,0.1908,0.1309
+Cafe,GIKafe,Lobia (Black-eyed Peas Curry),80.0,1 bowl (250g),260,14,40,6,9,,,0.175,3.25,21.54,0.5735,0.2324
+Cafe,GIKafe,Haleem,120.0,1 bowl (280g),380,26,32,14,6,,,0.2167,3.1667,27.37,0.7165,0.2314
+Cafe,GIKafe,Tea (Chai),30.0,1 cup (200ml),80,3,10,3,0,,,0.1,2.6667,15.0,0.3524,0.1757
+Mess,Central Mess,Cheese Omelette + Paratha + Tea,90.0,1 plate (280g),540,22,42,32,2,Breakfast,Friday,0.2444,6.0,16.3,0.6742,0.4616
+Mess,Central Mess,Chicken Sausage + Mayonnaise + Bread + Tea,90.0,1 plate (250g),480,18,44,26,2,Breakfast,Monday,0.2,5.3333,15.0,0.567,0.4028
+Mess,Central Mess,Halwa Puri + Safed Chana + Tea,90.0,1 plate (300g),620,14,80,26,6,Breakfast,Wednesday,0.1556,6.8889,9.03,0.4168,0.5243
+Mess,Central Mess,Aloo Paratha + Dahi + Tea,90.0,1 plate (290g),560,16,70,22,4,Breakfast,Thursday,0.1778,6.2222,11.43,0.4865,0.4724
+Mess,Central Mess,Paratha + Chicken Qeema + Tea,90.0,1 plate (280g),580,28,48,28,3,Breakfast,Friday,0.3111,6.4444,19.31,0.8449,0.5048
+Mess,Central Mess,French Toast + Tea,80.0,1 plate (200g),400,12,48,18,2,Breakfast,Saturday,0.15,5.0,12.0,0.4321,0.3701
+Mess,Central Mess,Anda Fry + Omelette + Bread + Jam + Tea,90.0,1 plate (280g),520,22,46,26,2,Breakfast,Sunday,0.2444,5.7778,16.92,0.6799,0.4437
+Mess,Central Mess,Chicken Haleem + Keema + Brown Piyaz + Roti,110.0,1 plate (420g),680,38,65,24,8,Lunch,Friday,0.3455,6.1818,22.35,0.9467,0.4873
+Mess,Central Mess,Surkh Lobia + Achar + Sabz Roti + Sabz Dunya,100.0,1 plate (380g),520,20,72,12,12,Lunch,Monday,0.2,5.2,15.38,0.5705,0.392
+Mess,Central Mess,Dal Masoor + Safed Chawal + Kachumar Salad,100.0,1 plate (400g),540,18,82,10,10,Lunch,Wednesday,0.18,5.4,13.33,0.5087,0.4059
+Mess,Central Mess,Chicken Kofta + Roti + Fruit,110.0,1 plate (380g),580,32,60,20,4,Lunch,Thursday,0.2909,5.2727,22.07,0.827,0.4081
+Mess,Central Mess,Sada Pulao + Shami Kabab + Raita,110.0,1 plate (420g),660,30,80,22,4,Lunch,Friday,0.2727,6.0,18.18,0.7522,0.4647
+Mess,Central Mess,Karahi Pakora + Roti,100.0,1 plate (350g),620,18,72,28,4,Lunch,Saturday,0.18,6.2,11.61,0.4929,0.4708
+Mess,Central Mess,Aloo Matar Karahi + Roti + Podina Chutney,100.0,1 plate (380g),580,16,78,20,8,Lunch,Sunday,0.16,5.8,11.03,0.4447,0.4361
+Mess,Central Mess,Chicken Biryani + Raita,120.0,1 plate (400g),680,34,82,20,4,Dinner,Friday,0.2833,5.6667,20.0,0.7916,0.439
+Mess,Central Mess,Chicken Fried + Seur Sauce + Chutney,120.0,1 plate (350g),620,36,32,36,2,Dinner,Monday,0.3,5.1667,23.23,0.8572,0.4007
+Mess,Central Mess,Chicken Palak + Roti + Kheere Mix,110.0,1 plate (380g),560,36,40,26,6,Dinner,Wednesday,0.3273,5.0909,25.71,0.9385,0.3977
+Mess,Central Mess,Chicken Shashlik + Vegetable Rice,120.0,1 plate (380g),640,38,58,26,4,Dinner,Thursday,0.3167,5.3333,23.75,0.8978,0.4159
+Mess,Central Mess,Makhni Handi + Roti,120.0,1 plate (360g),680,36,44,38,2,Dinner,Friday,0.3,5.6667,21.18,0.8383,0.4409
+Mess,Central Mess,Chicken Kabuli Pulao + Raita,110.0,1 plate (400g),700,34,88,20,4,Dinner,Saturday,0.3091,6.3636,19.43,0.8417,0.4981
+Mess,Central Mess,Chicken Steam Roast + Brown Rice + Chutney,120.0,1 plate (400g),620,42,60,18,3,Dinner,Sunday,0.35,5.1667,27.1,1.0,0.4064

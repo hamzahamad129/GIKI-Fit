@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIKI-FIT | Redefine Nutrition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-overlay"></div>
+
+    <nav class="navbar">
+        <div class="logo">GIKI-FIT<span>.</span></div>
+        <div class="nav-links">
+            <a href="#" class="active">Simulator</a>
+            <a href="#">About Models</a>
+            <a href="#">Menu Data</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero" id="hero-section">
+            <h1>ENGINEER YOUR <br><span class="highlight">NUTRITION.</span></h1>
+            <p>Powered by K-Nearest Neighbors & Greedy Knapsack Optimization.</p>
+            
+            <form id="simulation-form" class="glass-form">
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label for="weight">Weight (kg)</label>
+                        <input type="number" id="weight" placeholder="e.g. 75" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="height">Height (cm)</label>
+                        <input type="number" id="height" placeholder="e.g. 175" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="goal">Goal</label>
+                        <select id="goal" required>
+                            <option value="bulk">Bulk</option>
+                            <option value="cut">Cut</option>
+                            <option value="maintain">Maintain</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="gender">Gender</label>
+                        <select id="gender" required>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary">RUN ML PIPELINE <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></button>
+            </form>
+        </section>
+
+        <!-- Loading State -->
+        <section class="loading-state hidden" id="loading-section">
+            <div class="loader-circle"></div>
+            <h2 id="loading-text">Initializing Models...</h2>
+            <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+        </section>
+
+        <!-- Results Dashboard -->
+        <section class="results-dashboard hidden" id="results-section">
+            <div class="results-header">
+                <h2>YOUR <span class="highlight">OPTIMIZED</span> PLAN</h2>
+                <button id="reset-btn" class="btn-secondary">Run Again</button>
+            </div>
+            
+            <div class="macro-cards">
+                <div class="macro-card">
+                    <span class="macro-label">CALORIES</span>
+                    <span class="macro-value" id="res-cal">2750</span>
+                    <span class="macro-unit">kcal</span>
+                </div>
+                <div class="macro-card">
+                    <span class="macro-label">PROTEIN</span>
+                    <span class="macro-value" id="res-pro">180</span>
+                    <span class="macro-unit">g</span>
+                </div>
+                <div class="macro-card">
+                    <span class="macro-label">CARBS</span>
+                    <span class="macro-value" id="res-carb">310</span>
+                    <span class="macro-unit">g</span>
+                </div>
+                <div class="macro-card">
+                    <span class="macro-label">FAT</span>
+                    <span class="macro-value" id="res-fat">85</span>
+                    <span class="macro-unit">g</span>
+                </div>
+            </div>
+
+            <div class="meal-plan" id="meal-plan-container">
+                <!-- Meals will be injected here by JS -->
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
